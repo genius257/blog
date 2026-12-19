@@ -48,8 +48,8 @@ disqus:
 
 # Your website URL (e.g. http://amitmerchant1990.github.io or http://www.amitmerchant.com)
 # Used for Sitemap.xml and your RSS feed
-url: http://green-tag.dk/blog
-enforce_ssl: https://green-tag.dk/blog
+url: http://green-tag.dk
+enforce_ssl: https://green-tag.dk
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)
